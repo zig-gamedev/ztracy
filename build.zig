@@ -111,7 +111,7 @@ pub fn build(b: *std.Build) void {
         },
         .macos => {
             if (b.lazyDependency("system_sdk", .{})) |system_sdk| {
-                tracy.root_module.addFrameworkPath(system_sdk.path("System/Library/Frameworks"));
+                tracy.root_module.addFrameworkPath(system_sdk.path("macos12/System/Library/Frameworks"));
             }
         },
         else => {},
